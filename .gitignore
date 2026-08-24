@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs / temp
+*.log
+*.tmp
+
+# Local preview leftovers
+.vercel
+node_modules/
